@@ -11,12 +11,12 @@
     },
     "shopify-subscriptions": {
         "1": {
-            "count": 164,
-            "last_id": "2413566"
+            "count": 167,
+            "last_id": "2424750"
         },
         "2": {
-            "count": 74,
-            "last_id": "2409144"
+            "count": 75,
+            "last_id": "2428237"
         }
     },
     "kaching-subscriptions": {
@@ -27,17 +27,17 @@
     },
     "seal-subscriptions": {
         "1": {
-            "count": 16,
+            "count": 17,
             "last_id": "2307952"
         },
         "2": {
-            "count": 11,
+            "count": 10,
             "last_id": "2376330"
         }
     },
     "subscriptions-by-appstle": {
         "1": {
-            "count": 42,
+            "count": 41,
             "last_id": "2367501"
         },
         "2": {
@@ -47,7 +47,7 @@
     },
     "joy-subscription": {
         "1": {
-            "count": 6,
+            "count": 5,
             "last_id": "2240231"
         },
         "2": {
@@ -95,7 +95,7 @@
     },
     "bold-subscriptions": {
         "1": {
-            "count": 49,
+            "count": 48,
             "last_id": "2251640"
         },
         "2": {
