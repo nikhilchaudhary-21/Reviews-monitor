@@ -11,17 +11,17 @@
     },
     "shopify-subscriptions": {
         "1": {
-            "count": 167,
-            "last_id": "2424750"
+            "count": 169,
+            "last_id": "2436685"
         },
         "2": {
-            "count": 75,
+            "count": 76,
             "last_id": "2428237"
         }
     },
     "kaching-subscriptions": {
         "1": {
-            "count": 7,
+            "count": 6,
             "last_id": "2192503"
         }
     },
@@ -37,7 +37,7 @@
     },
     "subscriptions-by-appstle": {
         "1": {
-            "count": 41,
+            "count": 40,
             "last_id": "2367501"
         },
         "2": {
